@@ -1,5 +1,3 @@
-# Variable
-
 ## Declaring Variable
 
 Variable can be declared with `var` syntax and followed by a variable name. It can be any legal identifier.
