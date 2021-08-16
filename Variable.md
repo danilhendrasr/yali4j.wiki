@@ -1,3 +1,7 @@
+Variable is a symbolic name which is associated to a value and associated value in that variable is mutable.
+
+Variable in Yalija is represented by a legal identifier that starts with a letter or underscore (then can be followed by any number of letters, numbers or underscores). The variable name is case-sensitive.
+
 ## Declaring Variable
 
 Variable can be declared with `var` syntax and followed by a variable name. It can be any legal identifier.
