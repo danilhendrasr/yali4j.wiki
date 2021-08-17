@@ -13,8 +13,10 @@ This section separated into several sub-section. These will listed below:
 2. [Arithmetical Operators][arithmetic]
 3. [Assignment Operators][assignment]
 4. [Comparison Operators][comparison]
+5. [Logical Operators][logical]
 
 [precendence]: https://github.com/danilhendrasr/yalija/wiki/Operator-Precendence
 [arithmetic]: https://github.com/danilhendrasr/yalija/wiki/Arithmetical-Operators
 [assignment]: https://github.com/danilhendrasr/yalija/wiki/Assignment-Operators
 [comparison]: https://github.com/danilhendrasr/yalija/wiki/Comparison-Operators
+[logical]: https://github.com/danilhendrasr/yalija/wiki/Logical-Operators
