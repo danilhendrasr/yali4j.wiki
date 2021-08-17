@@ -19,6 +19,8 @@ Variable shouldn't be named with a reserved keyword in yalija. The keywords are 
 
 - var
 - print
+- and
+- or
 - if
 - else
 - for
