@@ -1,0 +1,27 @@
+Arithmetical operators does basic arithmetical operation. The list of supported arithmetical operators listed below:
+
+| Example | Name           | Result                 |
+| ------- | -------------- | ---------------------- |
+| -a      | Negation       | Opposite of a.         |
+| a + b   | Addition       | Sum of a and b.        |
+| a - b   | Subtraction    | Difference of a and b. |
+| a \* b  | Multiplication | Product of a and b.    |
+| a / b   | Division       | Quotient of a and b.   |
+
+The division operator `/` returns float number unless the two operands are integers which is evenly divisible. In which case, an integer value will be returned.
+
+Example of code:
+
+```js
+print -2 + 5;
+// Expected output: 3
+
+print 2 * -3;
+// Expected output: -6
+
+print 5 - 3 * -5;
+// Expected output: 20
+
+print 5 / 32;
+// Expected output: 0.15625
+```

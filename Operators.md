@@ -10,5 +10,7 @@ Operators can be categorized by how many operand they take. Unary operator takes
 This section separated into several sub-section. These will listed below:
 
 1. [Operator Precendence][precendence]
+2. [Arithmetical Operators][arithmetic]
 
 [precendence]: https://github.com/danilhendrasr/yalija/wiki/Operator-Precendence
+[arithmetic]: https://github.com/danilhendrasr/yalija/wiki/Arithmetical-Operators
