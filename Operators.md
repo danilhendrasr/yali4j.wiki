@@ -6,3 +6,9 @@ Must be started after variable and finished before loops or branches
 Operator is a symbolic for doing operation in a whole programming activity. It takes one or more values (or expressions) and yields another value.
 
 Operators can be categorized by how many operand they take. Unary operator takes an operand, eg. `!` (logical not) or `-` (arithmetic minus). Binary operator takes two operands, such as `+` (arithmetic addition), majority of operators categorized as this category.
+
+This section separated into several sub-section. These will listed below:
+
+1. [Operator Precendence][precendence]
+
+[precendence]: https://github.com/danilhendrasr/yalija/wiki/Operator-Precendence
