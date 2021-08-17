@@ -8,15 +8,15 @@ When non-associative operator that having equal precendence, it can't be used ne
 
 The following table lists the operators in order of precendence. This operator list was ascended from highest precendence to lowest precendence. Operators on the same line have equal precendence, in which case association decides grouping.
 
-| Associativity | Operator  | Additional Information  |
-| ------------- | --------- | ----------------------- |
-| right         | -         | arithmetic (unary -)    |
-| right         | !         | logical                 |
-| left          | \* / %    | arithmetic              |
-| left          | + -       | arithmetic (binary + -) |
-| left          | < <= > >= | comparison              |
-| left          | == !=     | comparison              |
-| right         | =         | assignment              |
-| (n/a)         | print     | print                   |
-| left          | and       | logical                 |
-| left          | or        | logical                 |
+| Associativity | Operator    | Additional Information  |
+| ------------- | ----------- | ----------------------- |
+| right         | `-`         | arithmetic (unary -)    |
+| right         | `!`         | logical                 |
+| left          | `* /`       | arithmetic              |
+| left          | `+ -`       | arithmetic (binary + -) |
+| left          | `< <= > >=` | comparison              |
+| left          | `== !=`     | comparison              |
+| right         | `=`         | assignment              |
+| (n/a)         | `print`     | print                   |
+| left          | `and`       | logical                 |
+| left          | `or`        | logical                 |
