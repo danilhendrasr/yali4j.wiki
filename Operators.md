@@ -12,7 +12,9 @@ This section separated into several sub-section. These will listed below:
 1. [Operator Precendence][precendence]
 2. [Arithmetical Operators][arithmetic]
 3. [Assignment Operators][assignment]
+4. [Comparison Operators][comparison]
 
 [precendence]: https://github.com/danilhendrasr/yalija/wiki/Operator-Precendence
 [arithmetic]: https://github.com/danilhendrasr/yalija/wiki/Arithmetical-Operators
 [assignment]: https://github.com/danilhendrasr/yalija/wiki/Assignment-Operators
+[comparison]: https://github.com/danilhendrasr/yalija/wiki/Comparison-Operators
