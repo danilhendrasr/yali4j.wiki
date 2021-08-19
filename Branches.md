@@ -5,5 +5,7 @@ Branches is used to express conditional expressions. If the condition becomes tr
 This section is divided into several parts. There are:
 
 1. [If Branch][law-of-if]
+2. [Else][law-of-else]
 
 [law-of-if]: https://github.com/danilhendrasr/yalija/wiki/If-Branch
+[law-of-else]: https://github.com/danilhendrasr/yalija/wiki/Else
